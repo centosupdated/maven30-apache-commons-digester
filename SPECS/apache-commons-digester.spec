@@ -7,7 +7,7 @@
 
 Name:          %{?scl_prefix}%{pkg_name}
 Version:       1.8.1
-Release:       19.7%{?dist}
+Release:       19.10%{?dist}
 Summary:       XML to Java object mapping module
 License:       ASL 2.0
 URL:           http://commons.apache.org/%{base_name}/
@@ -16,11 +16,11 @@ Source0:       http://archive.apache.org/dist/commons/%{base_name}/source/%{shor
 
 BuildArch:     noarch
 
-BuildRequires: %{?scl_prefix}javapackages-tools
+BuildRequires: %{?scl_prefix_java_common}javapackages-tools
 BuildRequires: %{?scl_prefix}apache-commons-parent >= 26-7
-BuildRequires: %{?scl_prefix}apache-commons-beanutils >= 1.8
-BuildRequires: %{?scl_prefix}apache-commons-logging >= 1.1.1
-BuildRequires: %{?scl_prefix}maven-local
+BuildRequires: %{?scl_prefix_java_common}apache-commons-beanutils >= 1.8
+BuildRequires: %{?scl_prefix_java_common}apache-commons-logging >= 1.1.1
+BuildRequires: %{?scl_prefix_java_common}maven-local
 BuildRequires: %{?scl_prefix}maven-antrun-plugin
 BuildRequires: %{?scl_prefix}maven-assembly-plugin
 BuildRequires: %{?scl_prefix}maven-resources-plugin
@@ -69,6 +69,15 @@ set -e -x
 %doc LICENSE.txt NOTICE.txt
 
 %changelog
+* Tue Jan 13 2015 Michael Simacek <msimacek@redhat.com> - 1.8.1-19.10
+- Mass rebuild 2015-01-13
+
+* Tue Jan 13 2015 Michael Simacek <msimacek@redhat.com> - 1.8.1-19.9
+- Rebuild to regenerate requires
+
+* Tue Jan 06 2015 Michael Simacek <msimacek@redhat.com> - 1.8.1-19.8
+- Mass rebuild 2015-01-06
+
 * Mon May 26 2014 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.8.1-19.7
 - Mass rebuild 2014-05-26
 
